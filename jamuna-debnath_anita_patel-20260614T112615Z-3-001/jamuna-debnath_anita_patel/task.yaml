@@ -1,0 +1,49 @@
+difficulty: hard
+
+modalities:
+  - text
+  - image
+  - document
+
+l1: property_space
+
+l2: interior_design_renovation
+
+task_type: multimodal_reconciliation
+
+required_apis:
+  - airtable
+  - quickbooks_online
+  - dropbox
+  - asana
+  - docusign
+
+distractor_apis:
+  - hubspot_crm
+
+persona_name: Anita Patel
+
+target_failure_rate: 0.40
+
+reasoning_requirements:
+  - cross_source_reconciliation
+  - temporal_reasoning
+  - budget_calculation
+  - discrepancy_detection
+  - approval_readiness_assessment
+  - accessibility_compliance_review
+
+traps:
+  - cross_source_contradiction
+  - temporal_trap
+  - omission_trap
+  - multi_hop_cost_calculation
+  - distractor_artifact_trap
+
+expected_output:
+  - approval_readiness_status
+  - key_findings
+  - identified_discrepancies
+  - budget_variance
+  - accessibility_findings
+  - final_recommendation
